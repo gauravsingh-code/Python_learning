@@ -91,3 +91,7 @@ Think of ASGI as a communication contract: it defines how the server communicate
 FastAPI = Your application (routes, business logic, validation).
 Uvicorn = The server that runs your application and communicates with clients.
 
+Line 32: task = Task(id=next_id, **data.model_dump())
+This builds the full Task object in two quick steps:
+data.model_dump() turns the Pydantic object into a regular Python dictionary: {"title": "Buy milk", "done": False}
+** (dictionary unpacking) spreads those key-value pairs as keyword arguments:
