@@ -36,10 +36,10 @@ Each step is one file in `practice/`.
 |---|---|---|
 | 01 ✅ | Variables, types, lists, loops, comprehensions | done |
 | 02 | Dicts, sets, tuples, unpacking | `dict.get`, `.items()`, dict comprehension | done |
-| 03 | Functions | default args, `*args/**kwargs`, `lambda`, `map/filter/sorted(key=)` |
-| 04 | Strings & file I/O | f-strings, `split/join/strip`, `open`, `json`, `csv` |
-| 05 | Error handling & modules | `try/except`, `import`, `if __name__ == "__main__"` |
-| 06 | OOP | class, `__init__`, methods, inheritance, `__repr__` (scikit-learn and PyTorch use this heavily) |
+| 03 | Functions | default args, `*args/**kwargs`, `lambda`, `map/filter/sorted(key=)` | done |
+| 04 | Strings & file I/O | f-strings, `split/join/strip`, `open`, `json`, `csv` | done |
+| 05 | Error handling & modules | `try/except`, `import`, `if __name__ == "__main__"` | done |
+| 06 | OOP | class, `__init__`, methods, inheritance, `__repr__` (scikit-learn and PyTorch use this heavily) | done |
 | 07 | Pythonic tools | `enumerate`, `zip`, generators, type hints, `dataclass` |
 
 **Project:** A CLI expense or house-price tracker that reads/writes JSON/CSV and uses classes.

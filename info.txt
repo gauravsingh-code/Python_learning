@@ -22,5 +22,72 @@ py -m venv venv -> activate with `venv\Scripts\activate` on Windows or `source v
 python -m pip freeze > requirements.txt  -> saves the current environment's packages to a file
 
 
+py -m pip install "psycopg[binary]" -> for connect postgres
+py -m pip show psycopg python-dotenv -> to check whether installed or not
+py -m pip install python-dotenv
 
+
+# pythonic tools 
+enumerate() — Loop with index and value.
+zip() — Iterate over multiple collections together.
+Generators — Produce values one at a time. uses 'yield'
+         - Values are generated on demand, which can significantly reduce memory usage.
+         - Syntax	Result
+            [x * 2 for x in range(5)]	List
+            (x * 2 for x in range(5))	Generator
+         - Real-world use: Processing a large historical candle file or streaming 
+           incoming market events without loading everything into memory.
+Type hints — Specify expected data types.
+          - Type hints do not automatically validate types at runtime. 
+            They help developers, IDEs and static type checkers such as mypy.
+          - 
+           Python type	 Type hint	     Example
+            Integer	    int	                price: int = 100
+            Decimal 	float	            price: float = 100.50
+            String	     str	            symbol: str = "NIFTY"
+            Boolean	    bool	            is_active: bool = True
+            No value	None	            result: None = None
+            Any type	Any	                value: Any = 100
+
+            from typing import Any
+            from typing import Optional
+
+
+dataclass — Create structured data objects easily.
+          - Suppose we want to store information about a stock.
+          
+          - from dataclasses import dataclass
+            @dataclass
+            class Stock:
+                symbol: str
+                price: float
+                quantity: int = 1
+         
+        - If we don't want object modification after creation
+          @dataclass(frozen=True)
+            class TradingSignal:
+                symbol: str
+                action: str
+                price: float
+            Attempting to change a field raises FrozenInstanceError.
+
+
+mypy — Static type checking.
+Pyright — Static type checking.
+Pydantic — Runtime data validation, especially useful with FastAPI.
+
+
+
+######## FastAPI ################
+ASGI (Async Server Gatway Interface): A standard interface between asynchronous Python web servers and applications.
+Uvicorn: The ASGI server that runs our application.
+Starlette: The lightweight ASGI toolkit underlying FastAPI's web functionality.
+Pydantic: The library FastAPI uses for data validation and serialization.
+
+to run with server : fastapi dev .\01_demo.py
+python -m uvicorn main:app --reload   --> alternative
+
+Think of ASGI as a communication contract: it defines how the server communicates with your application.
+FastAPI = Your application (routes, business logic, validation).
+Uvicorn = The server that runs your application and communicates with clients.
 
