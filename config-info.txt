@@ -1,0 +1,10 @@
+To add a new cell below the current one, press Esc first (so the cell's border turns blue and you're no longer typing), then press B.
+
+Shortcut	What it does
+B	Adds a new cell below
+A	Adds a new cell above
+Alt+Enter	Runs the current cell, then adds a new cell below (works while typing)
+Shift+Enter	Runs the current cell and moves to the next one; on the last cell it adds a new one
+M	Turns the selected cell into Markdown
+Y	Turns the selected cell into code
+The new cell is a Python code cell. For a Markdown cell, press B and then M.
