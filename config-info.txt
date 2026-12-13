@@ -1,4 +1,4 @@
-To add a new cell below the current one, press Esc first (so the cell's border turns blue and you're no longer typing), then press B.
+1. To add a new cell below the current one, press Esc first (so the cell's border turns blue and you're no longer typing), then press B.
 
 Shortcut	What it does
 B	Adds a new cell below
@@ -8,3 +8,18 @@ Shift+Enter	Runs the current cell and moves to the next one; on the last cell it
 M	Turns the selected cell into Markdown
 Y	Turns the selected cell into code
 The new cell is a Python code cell. For a Markdown cell, press B and then M.
+
+2. pip : 
+pip list
+pip show langchain
+pip index versions pip
+python -m pip install --upgrade pip
+
+| What you want to do | Command |
+| --- | --- |
+| Start a new project | `uv init` |
+| Install & save package | `uv add langchain langgraph` |
+| Remove a package | `uv remove langgraph` |
+| Run a script inside `.venv` | `uv run python script.py` |
+| Run FastAPI inside `.venv` | `uv run fastapi dev 01_demo.py` |
+| Recreate env on another PC | `uv sync` |

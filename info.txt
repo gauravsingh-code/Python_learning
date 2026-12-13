@@ -95,3 +95,18 @@ Line 32: task = Task(id=next_id, **data.model_dump())
 This builds the full Task object in two quick steps:
 data.model_dump() turns the Pydantic object into a regular Python dictionary: {"title": "Buy milk", "done": False}
 ** (dictionary unpacking) spreads those key-value pairs as keyword arguments:
+
+---------Distribution-----------
+Density Height = Count/total samples*bin width
+
+
+###################LangGraph##################
+1. Type Annotations : 
+-  Dictionary Type
+- Union Type
+- Optional Type
+- Any Type
+- Lambda Functions - way to write a smaller functionality
+
+2. Pass thorugh function - lambda 
+we use this at the conditional Graph
