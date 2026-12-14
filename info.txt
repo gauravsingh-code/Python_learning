@@ -108,5 +108,9 @@ Density Height = Count/total samples*bin width
 - Any Type
 - Lambda Functions - way to write a smaller functionality
 
-2. Pass thorugh function - lambda 
-we use this at the conditional Graph
+2. Pass thorugh function - lambda state:state
+- we use this at the conditional Graph
+- Same as : def router_node(state):
+              return state
+-> It takes state in and returns the exact same state untouched — it doesn't modify any numbers.
+->> we need this when we need "Junction"
