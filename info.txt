@@ -114,3 +114,24 @@ Density Height = Count/total samples*bin width
               return state
 -> It takes state in and returns the exact same state untouched — it doesn't modify any numbers.
 ->> we need this when we need "Junction"
+
+3. Annotated Types
+- Annotated types allow you to attach metadata to type hints.
+- Example:
+  from typing import Annotated
+  Age = Annotated[int, "Age in years"]
+  def set_age(age: Age):
+      print(f"Setting age to {age}")
+
+4.Sequences
+- Sequences are ordered collections of items.
+- Examples include lists, tuples, and strings.
+- You can use type annotations to specify the type of elements in a sequence:
+  from typing import Sequence
+  def process_numbers(numbers: Sequence[int]):
+      for number in numbers:
+          print(number)
+
+
+
+-------Use response.text for google api responses -----------------

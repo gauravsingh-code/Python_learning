@@ -23,3 +23,7 @@ python -m pip install --upgrade pip
 | Run a script inside `.venv` | `uv run python script.py` |
 | Run FastAPI inside `.venv` | `uv run fastapi dev 01_demo.py` |
 | Recreate env on another PC | `uv sync` |
+
+
+-- too use gemini
+uv add langchain-google-genai
