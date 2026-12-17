@@ -1,0 +1,4 @@
+You: hi
+AI: Hi there! How can I help you today?
+You: 2 + 2
+AI: 2 + 2 = 4
