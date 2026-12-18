@@ -134,4 +134,4 @@ Density Height = Count/total samples*bin width
 
 
 
--------Use response.text for google api responses -----------------
+-------Use response.text for only got response google api responses -----------------
