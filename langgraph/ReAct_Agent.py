@@ -10,7 +10,7 @@ from langgraph.graph import StateGraph,START, END
 from langgraph.prebuilt import ToolNode
 from langchain_core.messages import HumanMessage, AIMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
-
+from langgraph.checkpoint.memory import InMemorySaver
 
 # Annotated 
 # email = Annotated[str, "Email should be valid"]
@@ -85,15 +85,29 @@ graph.add_conditional_edges("our_agent", should_continue, {
 })
 graph.add_edge("tools", "our_agent") 
 
-app = graph.compile()
+memory = InMemorySaver()
+app = graph.compile(checkpointer=memory)
 
 def print_stream(stream):
+    # print("STReSM ---------- ", stream)
     for s in stream:
         message = s["messages"][-1]
         if isinstance(message, tuple):
-            print(message)
+            print("final message:  ", message)
         else:
             message.pretty_print()
-        
-inputs = {"messages": [("user", "Add 40 + 12 and then multiply the result by 6. Also tell me a joke please.")]}
-print_stream(app.stream(inputs, stream_mode="values"))
+
+config = {"configurable":{"thread_id":"1"}}        
+# inputs = {"messages": [("user", "Add 40 + 12 and then multiply the result by 6. Also tell me a joke please.")]}
+user_input = input("Enter your query: ")
+while user_input != "exit":
+    inputs = {"messages": [("user", user_input)]}
+    print_stream(app.stream(inputs, config=config, stream_mode="values"))
+    # response =  app.invoke(inputs)
+    # print("Response: ", response["messages"][-1].text)
+    user_input = input("Enter your query: ")
+
+print(app.get_state(config).values["messages"])
+
+# In Memory Saver lives in the -> RAM
+# It will store the state of the graph in memory for the duration of the program execution
