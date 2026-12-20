@@ -135,3 +135,6 @@ Density Height = Count/total samples*bin width
 
 
 -------Use response.text for only got response google api responses -----------------
+
+5. We can add whisper -> voice agent 
+own knnowledge base 

@@ -1,0 +1,15 @@
+# Welcome to Python Programming!
+
+Python is a high-level, interpreted programming language known for its clear syntax and readability. It is widely used in web development, data science, artificial intelligence, and more.
+
+## Why Learn Python?
+- **Easy to Learn:** Its syntax resembles natural English, making it beginner-friendly.
+- **Versatile:** Can be used for small scripts to massive web applications and machine learning models.
+- **Large Community:** Millions of developers worldwide contribute to libraries, tutorials, and support forums.
+
+## Your First Python Code
+```python
+print("Hello, World!")
+```
+
+Happy coding!
