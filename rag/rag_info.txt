@@ -1,0 +1,14 @@
+Source documents
+PDF, TXT, DOCX
+   ->
+Document objects
+Content + Metadata
+    ->
+Text splitting
+Smaller document chunks
+    ->
+Embeddings
+Convert text into vectors
+    ->
+Vector database
+Retrieve relevant chunks

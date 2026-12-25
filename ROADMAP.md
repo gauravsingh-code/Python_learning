@@ -40,7 +40,7 @@ Each step is one file in `practice/`.
 | 04 | Strings & file I/O | f-strings, `split/join/strip`, `open`, `json`, `csv` | done |
 | 05 | Error handling & modules | `try/except`, `import`, `if __name__ == "__main__"` | done |
 | 06 | OOP | class, `__init__`, methods, inheritance, `__repr__` (scikit-learn and PyTorch use this heavily) | done |
-| 07 | Pythonic tools | `enumerate`, `zip`, generators, type hints, `dataclass` |
+| 07 | Pythonic tools | `enumerate`, `zip`, generators, type hints, `dataclass` | done | 
 
 **Project:** A CLI expense or house-price tracker that reads/writes JSON/CSV and uses classes.
 
@@ -55,8 +55,8 @@ Learn each concept **in NumPy code**, not on paper.
 
 ## Phase 3 — Data Stack: NumPy, pandas, Matplotlib (Weeks 3–5)
 - **NumPy:** arrays, shape/reshape, indexing, boolean masks, broadcasting, vectorization (no loops)
-- **pandas:** `read_csv`, `head/info/describe`, `loc/iloc`, filtering, `groupby`, `merge`, `fillna/dropna`, `apply`, `value_counts`
-- **Visualization:** histogram, scatter, box plot, correlation heatmap (Matplotlib/Seaborn)
+- **pandas:** `read_csv`, `head/info/describe`, `loc/iloc`, filtering, `groupby`, `merge`, `fillna/dropna`, `apply`, `value_counts` [done ]
+- **Visualization:** histogram, scatter, box plot, correlation heatmap (Matplotlib/Seaborn)  [done ]
 - **EDA workflow:** load → inspect → clean → visualize → find insights
 
 **Project:** EDA on a Kaggle dataset (for example, House Prices or Titanic) in a notebook, written up with insights.
