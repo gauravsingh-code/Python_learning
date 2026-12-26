@@ -1,3 +1,5 @@
+
+1.
 Source documents
 PDF, TXT, DOCX
    ->
@@ -12,3 +14,10 @@ Convert text into vectors
     ->
 Vector database
 Retrieve relevant chunks
+
+2. 
+In chain = prompt | model | parser (text_loaders.py),
+ StrOutputParser() simply unwraps the LLM's reply into a plain Python string (str).
+
+3. uv pip install pypdf -> require for the PyPDF
+
